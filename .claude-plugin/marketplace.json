@@ -1,0 +1,25 @@
+{
+  "name": "skydiver",
+  "description": "skydiver's Claude Code plugins.",
+  "owner": {
+    "name": "Martín M."
+  },
+  "plugins": [
+    {
+      "name": "sdd-team",
+      "source": {
+        "source": "github",
+        "repo": "skydiver/claude-sdd-team"
+      },
+      "description": "SDD multi-agent team: orchestrator + 6 specialists, opt-in via /sdd."
+    },
+    {
+      "name": "recording-feature-demos",
+      "source": {
+        "source": "github",
+        "repo": "skydiver/claude-recording-demos"
+      },
+      "description": "Record captioned (optionally narrated) MP4 demos of web app features via the Chrome DevTools MCP screencast."
+    }
+  ]
+}
